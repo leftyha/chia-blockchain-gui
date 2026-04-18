@@ -1,0 +1,2 @@
+{"id":"Q-2026-04-18-001","priority":"high","task":"Trace all renderer inputs that can become script execution to upgrade/downgrade H-2026-04-18-001.","status":"pending"}
+{"id":"Q-2026-04-18-002","priority":"medium","task":"Review CI workflows for supply-chain script execution hardening and token scopes.","status":"pending"}

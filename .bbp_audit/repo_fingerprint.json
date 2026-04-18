@@ -1,0 +1,22 @@
+{
+  "commit": "ea6d637",
+  "branch": "work",
+  "default_branch": "unknown",
+  "languages": ["TypeScript", "TSX", "JavaScript"],
+  "frameworks": ["Electron", "React", "Redux Toolkit"],
+  "package_managers": ["npm"],
+  "dependency_manifests": ["package.json", "package-lock.json", "packages/gui/package.json", "packages/api/package.json", "packages/api-react/package.json", "packages/core/package.json", "packages/wallets/package.json", "packages/icons/package.json"],
+  "ci_files": [".github/workflows/audit.yml", ".github/workflows/code-check.yml", ".github/workflows/dependency-review.yml"],
+  "infra_files": [],
+  "auth_modules": ["packages/gui/src/electron/utils/webSocketBridge.ts", "packages/gui/src/electron/main.tsx"],
+  "network_entry_points": ["packages/gui/src/electron/utils/fetchJSON.ts", "packages/gui/src/electron/main.tsx", "packages/gui/src/electron/CacheManager.ts", "packages/gui/src/electron/utils/webSocketBridge.ts"],
+  "hotspot_hashes": {
+    "packages/gui/src/electron/main.tsx": "0c66a71b10657629222fd0fa45b3b36a61c0b28d36ebdaba53f0ed71141ff3e5",
+    "packages/gui/src/electron/preload.ts": "c15e19a9bcfe5eef743829c382f74123ee05488124793163bb82f8a9e5b3655e",
+    "packages/gui/src/electron/utils/fetchJSON.ts": "c2ae241d216c50102b354a533dbe972984ff1006144b715de7bb5b38f1619bf9",
+    "packages/gui/src/electron/utils/isValidURL.ts": "a9435939b9ebcab374089f991b34d65df3a297b1aba92754aa45674a4d2ad215",
+    "packages/gui/src/electron/CacheManager.ts": "91d82b1cb72dbe7d295be891c716b9e83f22c7373195e55dcdb36bee8d6d564e",
+    "packages/gui/src/electron/utils/openExternal.ts": "2f5778be613669076fe6aaec975f7b25fd82dcb577f6484f1f3883eb13daa7f1",
+    "packages/gui/src/electron/utils/webSocketBridge.ts": "f52ee6be795bbf87f77ad268a0ffae2aab9da89b2b2a578b66b12b453cdd4158"
+  }
+}

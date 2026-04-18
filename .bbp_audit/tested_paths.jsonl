@@ -1,0 +1,4 @@
+{"id":"T-2026-04-18-001","path":"IPC AppAPI handlers in electron main","method":"static review","files":["packages/gui/src/electron/main.tsx","packages/gui/src/electron/preload.ts"],"result":"completed"}
+{"id":"T-2026-04-18-002","path":"URL validation shared helper","method":"static review","files":["packages/gui/src/electron/utils/isValidURL.ts","packages/gui/src/electron/utils/openExternal.ts","packages/gui/src/electron/utils/fetchJSON.ts"],"result":"completed"}
+{"id":"T-2026-04-18-003","path":"WebSocket privileged command gating","method":"static review","files":["packages/gui/src/electron/utils/webSocketBridge.ts","packages/gui/src/electron/main.tsx"],"result":"completed"}
+{"id":"T-2026-04-18-004","path":"Renderer dangerous sink grep","method":"command-line search","command":"rg -n dangerouslySetInnerHTML|innerHTML\\s*=|eval\\(|new Function","result":"no findings"}
