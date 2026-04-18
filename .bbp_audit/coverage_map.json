@@ -1,0 +1,30 @@
+{
+  "updated_at": "2026-04-18T00:00:00Z",
+  "areas": [
+    {
+      "name": "electron_ipc_surface",
+      "status": "covered",
+      "evidence": ["Reviewed AppAPI/CacheAPI/LinkAPI/ChiaLogsAPI handlers in packages/gui/src/electron/main.tsx and preload.ts"]
+    },
+    {
+      "name": "external_url_handling",
+      "status": "covered",
+      "evidence": ["Validated URL gate in packages/gui/src/electron/utils/isValidURL.ts and callers openExternal/fetchJSON/main IPC fetch paths"]
+    },
+    {
+      "name": "websocket_bridge_permissions",
+      "status": "covered",
+      "evidence": ["Reviewed command allow-list enforcement and private key blocking in webSocketBridge + main onSend hook"]
+    },
+    {
+      "name": "dialog_and_browserwindow_hardening",
+      "status": "covered",
+      "evidence": ["Verified contextIsolation/sandbox/webviewTag/nodeIntegration flags in main and openReactDialog"]
+    },
+    {
+      "name": "xss_sinks_in_renderer",
+      "status": "covered",
+      "evidence": ["Keyword review found no dangerouslySetInnerHTML/eval/new Function sinks in first-party source"]
+    }
+  ]
+}
